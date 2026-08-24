@@ -1,0 +1,20 @@
+{
+  "short_name": "LCS Tubos e Chapas",
+  "name": "LCS Tubos e Chapas - Portal Oficial",
+  "icons": [
+    {
+      "src": "/lcstubos_assets/images/421a70a8a_LogoLCS.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/lcstubos_assets/images/421a70a8a_LogoLCS.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2937",
+  "display": "standalone"
+}
