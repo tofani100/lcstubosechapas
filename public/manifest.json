@@ -1,20 +1,22 @@
 {
+  "name": "LCS Tubos e Chapas",
   "short_name": "LCS Tubos e Chapas",
-  "name": "LCS Tubos e Chapas - Portal Oficial",
+  "description": "Seu principal portal online para tubos, laminados e chapas de aço de alta qualidade. Explore nossos produtos, saiba mais sobre nossos serviços e solicite um orçamento com facilidade.",
   "icons": [
     {
-      "src": "/lcstubos_assets/images/421a70a8a_LogoLCS.png",
-      "type": "image/png",
-      "sizes": "192x192"
+      "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68d5f8d4fb7afac99ea6bab6/421a70a8a_LogoLCS.png",
+      "sizes": "192x192",
+      "type": "image/png"
     },
     {
-      "src": "/lcstubos_assets/images/421a70a8a_LogoLCS.png",
-      "type": "image/png",
-      "sizes": "512x512"
+      "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68d5f8d4fb7afac99ea6bab6/421a70a8a_LogoLCS.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ],
-  "start_url": "/",
+  "start_url": "https://lcstubosechapas.com.br",
+  "display": "standalone",
+  "theme_color": "#000000",
   "background_color": "#ffffff",
-  "theme_color": "#1f2937",
-  "display": "standalone"
+  "scope": "https://lcstubosechapas.com.br"
 }

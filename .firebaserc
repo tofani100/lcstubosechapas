@@ -1,5 +1,14 @@
 {
   "projects": {
-    "default": "lcstubosechapas-prod"
+    "default": "playcomunique-site"
+  },
+  "targets": {
+    "playcomunique-site": {
+      "hosting": {
+        "lcstubosechapas": [
+          "lcstubosechapas-site"
+        ]
+      }
+    }
   }
 }

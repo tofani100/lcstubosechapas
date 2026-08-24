@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "lcstubosechapas-site",
     "public": "dist",
     "ignore": [
       "firebase.json",
